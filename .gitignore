@@ -11,7 +11,6 @@ models/
 
 # === Datasets & Data ===
 # تجنب رفع البيانات والملفات الكبيرة
-*.csv
 *.tsv
 *.json
 *.parquet
