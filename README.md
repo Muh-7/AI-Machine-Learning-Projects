@@ -18,7 +18,7 @@ The goal of this repository is not only to build working models, but also to und
 | 04 | Deep CNN for Text Classification | ✅ Completed |
 | 05 | Human Emotion Detection | ✅ Completed |
 | 06 | Spam & Ham Classification (SVC) | ✅ Completed |
-| 07 | Neural Machine Translation | ⏳ Coming Soon |
+| 07 | Neural Machine Translation | ✅ Completed |
 | 08 | Age & Gender Estimation | ⏳ Coming Soon |
 
 ---
